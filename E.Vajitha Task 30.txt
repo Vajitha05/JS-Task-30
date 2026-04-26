@@ -1,0 +1,54 @@
+1.Create a Project for Online Shopping. Add Products to the Cart and the Count should increase as the Products are added to the Cart.
+
+Ans:  <!DOCTYPE html>
+<html>
+<head>
+  <title>Shopping Cart</title>
+</head>
+<body>
+
+<h2>My Shop</h2>
+
+<p> Cart Items: <span id="count">0</span></p>
+
+<ul>
+  <li>Pen 
+    <button onclick="add()">Add</button>
+  </li>
+
+  <li>Book 
+    <button onclick="add()">Add</button>
+  </li>
+
+  <li>Pencil 
+    <button onclick="add()">Add</button>
+  </li>
+</ul>
+
+<script>
+  let count = 0;
+
+  function add() {
+    count++;
+    document.getElementById("count").innerText = count;
+  }
+</script>
+
+</body>
+</html>
+
+2.Write a function that accepts a callback.
+
+Ans: function add(a, b, callback) {
+  let result = a + b;
+  callback(result);
+}
+
+function display(res) {
+  console.log(res);
+}
+
+add(5, 3, display);
+
+Output: 8
+
